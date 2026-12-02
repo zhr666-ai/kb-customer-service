@@ -1,0 +1,90 @@
+[
+  {
+    "id": "P1001",
+    "name": "夏日碎花连衣裙",
+    "category": "女装",
+    "price": 129.0,
+    "stock": 120,
+    "description": "轻盈雪纺面料，收腰 A 字版型，适合日常通勤与周末出游。提供 S-XL 四个尺码，可机洗低温熨烫。",
+    "image": "assets/products/p1001.jpg",
+    "on_shelf": true,
+    "created_at": "2026-11-28T10:20:00+08:00"
+  },
+  {
+    "id": "P1002",
+    "name": "轻量降噪蓝牙耳机",
+    "category": "数码",
+    "price": 299.0,
+    "stock": 8,
+    "description": "双麦克风通话降噪，单次续航 6 小时，配合充电盒可用 24 小时。支持蓝牙 5.3 与低延迟游戏模式。",
+    "image": "assets/products/p1002.jpg",
+    "on_shelf": true,
+    "created_at": "2026-11-26T15:40:00+08:00"
+  },
+  {
+    "id": "P1003",
+    "name": "北欧原木床头灯",
+    "category": "家居",
+    "price": 189.0,
+    "stock": 0,
+    "description": "白蜡木灯座搭配亚麻灯罩，三档暖光调节，适合卧室与书房。含 1.8 米电源线，灯泡需另购。",
+    "image": "assets/products/p1003.jpg",
+    "on_shelf": false,
+    "created_at": "2026-11-24T09:05:00+08:00"
+  },
+  {
+    "id": "P1004",
+    "name": "氨基酸温和洁面乳",
+    "category": "美妆",
+    "price": 79.9,
+    "stock": 56,
+    "description": "氨基酸表活配方，泡沫细腻易冲洗，清洁后不紧绷。无香精无酒精，敏感肌可用，净含量 120ml。",
+    "image": "assets/products/p1004.jpg",
+    "on_shelf": true,
+    "created_at": "2026-11-22T14:10:00+08:00"
+  },
+  {
+    "id": "P1005",
+    "name": "每日坚果混合装 30 袋",
+    "category": "食品",
+    "price": 69.9,
+    "stock": 300,
+    "description": "巴旦木、腰果、核桃仁与蔓越莓干科学配比，独立小袋锁鲜。每袋 25g，适合办公室加餐与差旅携带。",
+    "image": "assets/products/p1005.jpg",
+    "on_shelf": true,
+    "created_at": "2026-11-20T11:30:00+08:00"
+  },
+  {
+    "id": "P1006",
+    "name": "儿童益智积木 120 粒",
+    "category": "母婴",
+    "price": 159.0,
+    "stock": 15,
+    "description": "大颗粒圆角设计，适合 3 岁以上儿童抓握。含 120 粒基础砖与拼搭说明书，帮助培养空间认知与动手能力。",
+    "image": "assets/products/p1006.jpg",
+    "on_shelf": true,
+    "created_at": "2026-11-18T16:45:00+08:00"
+  },
+  {
+    "id": "P1007",
+    "name": "专业缓震跑鞋",
+    "category": "运动",
+    "price": 459.0,
+    "stock": 3,
+    "description": "高回弹中底搭配透气网面，适合 5-10 公里日常慢跑。后跟稳定片增强支撑，鞋楦偏窄，建议选大半码。",
+    "image": "assets/products/p1007.jpg",
+    "on_shelf": true,
+    "created_at": "2026-11-15T08:50:00+08:00"
+  },
+  {
+    "id": "P1008",
+    "name": "复古帆布单肩包",
+    "category": "箱包",
+    "price": 139.0,
+    "stock": 42,
+    "description": "加厚帆布面料，主袋可放下 13 英寸笔记本，内置拉链暗袋。肩带长度可调，适合通勤与短途出行。",
+    "image": "assets/products/p1008.jpg",
+    "on_shelf": false,
+    "created_at": "2026-11-12T13:25:00+08:00"
+  }
+]

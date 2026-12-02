@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480" role="img" aria-label="商品示例图">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ce93d8"/>
+      <stop offset="1" stop-color="#7b1fa2"/>
+    </linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".55"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="480" rx="28" fill="url(#g)"/>
+  <circle cx="392" cy="82" r="110" fill="#ffffff" opacity=".12"/>
+  <circle cx="72" cy="410" r="130" fill="#ffffff" opacity=".1"/>
+  <rect x="108" y="108" width="264" height="264" rx="48" fill="url(#s)"/>
+  <text x="240" y="280" text-anchor="middle" font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, sans-serif"
+        font-size="126" font-weight="700" fill="#7b1fa2" opacity=".92">洁</text>
+  <text x="240" y="404" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+        font-size="20" letter-spacing="6" fill="#ffffff" opacity=".85">CARE</text>
+</svg>

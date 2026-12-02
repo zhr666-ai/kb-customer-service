@@ -1,0 +1,160 @@
+@media (max-width: 1180px) {
+  .dashboard-columns,
+  .settings-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .chat-layout {
+    height: auto;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .conversation-panel {
+    max-height: 210px;
+  }
+
+  .chat-panel {
+    height: 68vh;
+    min-height: 460px;
+  }
+
+  .knowledge-search {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .page-header {
+    flex-direction: column;
+  }
+
+  .toolbar {
+    align-items: stretch;
+  }
+
+  .toolbar .input,
+  .toolbar .select {
+    width: 100%;
+  }
+
+  .toolbar-spacer {
+    display: none;
+  }
+
+  .table-wrap {
+    border: 0;
+    overflow: visible;
+  }
+
+  .table,
+  .table tbody,
+  .table tr,
+  .table td {
+    display: block;
+    width: 100%;
+  }
+
+  .table thead {
+    display: none;
+  }
+
+  .table tr {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--space-3);
+    background: var(--surface);
+    padding: var(--space-2) 0;
+  }
+
+  .table td {
+    border-bottom: 0;
+    padding: 6px var(--space-4);
+  }
+
+  .table td::before {
+    content: attr(data-label);
+    display: block;
+    color: var(--text-faint);
+    font-size: var(--text-xs);
+    margin-bottom: 2px;
+  }
+
+  .table .cell-actions {
+    padding-top: var(--space-2);
+  }
+
+  .message {
+    max-width: 94%;
+  }
+
+  .toast-stack {
+    top: auto;
+    bottom: var(--space-4);
+    right: var(--space-3);
+    left: var(--space-3);
+    max-width: none;
+  }
+
+  .modal {
+    max-height: calc(100vh - 24px);
+  }
+}
+
+@media (max-width: 420px) {
+  .topbar-title {
+    font-size: var(--text-base);
+  }
+
+  .topbar-right .btn {
+    min-height: 32px;
+    padding: 0 var(--space-2);
+  }
+
+  .page {
+    padding: var(--space-3);
+  }
+
+  .chat-header-meta {
+    display: none;
+  }
+
+  .composer {
+    padding: var(--space-2) var(--space-3) var(--space-3);
+  }
+
+  .bar-row {
+    grid-template-columns: 86px minmax(0, 1fr) 30px;
+  }
+}
+
+@media (max-width: 960px) {
+  .live-console {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .live-queue {
+    min-height: 240px;
+    max-height: 320px;
+  }
+
+  .live-panel {
+    min-height: 460px;
+    max-height: none;
+  }
+
+  .quality-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,1201 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-02T10:00:00+08:00",
+  "items": [
+    {
+      "question": "如何申请退货？",
+      "answer": "申请退货请按以下步骤操作：1）进入「我的订单」，找到对应订单；2）点击「申请售后」并选择「退货」；3）填写退货原因并上传凭证；4）提交后等待审核，审核通过会推送退货地址。请在收到地址后 7 日内寄回商品。",
+      "id": "ret_001",
+      "aliases": [
+        "怎么退货",
+        "退货流程",
+        "我要退货",
+        "申请退货"
+      ],
+      "category": "售后服务",
+      "keywords": [
+        "退货",
+        "售后",
+        "申请",
+        "流程"
+      ],
+      "priority": 10,
+      "enabled": true,
+      "updated_at": "2026-12-01T10:49:48+00:00"
+    },
+    {
+      "question": "退货运费由谁承担？",
+      "answer": "因商品质量问题或发错货产生的退货运费由我们承担；因个人喜好、尺码选错等非质量原因退货，运费由买家承担。具体以售后审核结果为准。",
+      "id": "ret_002",
+      "aliases": [
+        "退货邮费",
+        "谁付运费",
+        "退货运费谁出",
+        "运费谁承担"
+      ],
+      "category": "售后服务",
+      "keywords": [
+        "退货",
+        "运费",
+        "邮费",
+        "承担"
+      ],
+      "priority": 8,
+      "enabled": true,
+      "updated_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "question": "怎么查询物流进度？",
+      "answer": "您可以在「我的订单」中点击对应订单的「查看物流」，实时查看快递公司和运单号。若物流信息 48 小时未更新，可联系人工客服核实。",
+      "id": "log_001",
+      "aliases": [
+        "物流查询",
+        "快递到哪了",
+        "查快递",
+        "查物流"
+      ],
+      "category": "物流配送",
+      "keywords": [
+        "物流",
+        "快递",
+        "运单号",
+        "进度"
+      ],
+      "priority": 9,
+      "enabled": true,
+      "updated_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "question": "如何开具发票？",
+      "answer": "订单完成后，进入「我的订单」选择「申请发票」，填写抬头、税号和接收邮箱即可。电子发票通常在 1 个工作日内发送至您的邮箱。",
+      "id": "inv_001",
+      "aliases": [
+        "发票申请",
+        "开发票",
+        "电子发票",
+        "怎么开发票"
+      ],
+      "category": "财务票据",
+      "keywords": [
+        "发票",
+        "抬头",
+        "税号",
+        "邮箱"
+      ],
+      "priority": 7,
+      "enabled": true,
+      "updated_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "question": "支持哪些支付方式？",
+      "answer": "目前支持微信支付、支付宝以及主流银行卡支付。企业客户可申请对公转账，具体请联系人工客服开通。",
+      "id": "pay_001",
+      "aliases": [
+        "怎么付款",
+        "支付方式",
+        "能用微信支付吗",
+        "支持支付宝吗"
+      ],
+      "category": "支付与价格",
+      "keywords": [
+        "支付",
+        "微信",
+        "支付宝",
+        "银行卡",
+        "对公转账"
+      ],
+      "priority": 6,
+      "enabled": true,
+      "updated_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "question": "可以修改收货地址吗？",
+      "answer": "订单未发货前可在「我的订单」中点击「修改地址」自助修改。订单一旦发货，地址无法直接更改，建议联系快递公司申请改派。",
+      "id": "addr_001",
+      "aliases": [
+        "改地址",
+        "修改地址",
+        "收货地址改不了"
+      ],
+      "category": "订单服务",
+      "keywords": [
+        "地址",
+        "收货",
+        "发货",
+        "改派"
+      ],
+      "priority": 6,
+      "enabled": true,
+      "updated_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "question": "产品保修期是多久？",
+      "answer": "标准商品保修期为自签收之日起 12 个月。部分特殊品类以商品详情页说明为准。保修期内出现非人为损坏，可免费维修或更换。",
+      "id": "warranty_001",
+      "aliases": [
+        "保修多久",
+        "质保期",
+        "保修期多长时间"
+      ],
+      "category": "售后服务",
+      "keywords": [
+        "保修",
+        "质保",
+        "维修",
+        "签收"
+      ],
+      "priority": 7,
+      "enabled": true,
+      "updated_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "question": "优惠券可以叠加使用吗？",
+      "answer": "同一订单只能使用一张优惠券，不可与满减活动叠加。店铺券和平台券如活动页明确标注可叠加，则以页面规则为准。",
+      "id": "coupon_001",
+      "aliases": [
+        "优惠券叠加",
+        "能用几张券",
+        "优惠券和满减一起用"
+      ],
+      "category": "支付与价格",
+      "keywords": [
+        "优惠券",
+        "叠加",
+        "满减",
+        "平台券"
+      ],
+      "priority": 5,
+      "enabled": true,
+      "updated_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "question": "如何联系人工客服？",
+      "answer": "人工客服服务时间为每日 09:00-21:00。您可以在当前对话中输入「转人工」，或拨打客服热线 400-XXX-XXXX（示例号码，请按实际业务替换）。",
+      "id": "human_001",
+      "aliases": [
+        "转人工",
+        "人工客服",
+        "客服电话",
+        "找人工"
+      ],
+      "category": "人工服务",
+      "keywords": [
+        "人工",
+        "客服",
+        "电话",
+        "转人工"
+      ],
+      "priority": 3,
+      "enabled": true,
+      "updated_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "question": "夏日碎花连衣裙的面料和版型是什么？",
+      "answer": "面料为轻薄雪纺（100% 聚酯纤维），内衬为棉质，收腰 A 字版型。建议冷水轻柔手洗或机洗轻柔模式，低温熨烫，避免暴晒。",
+      "id": "sku_p1001_fabric",
+      "aliases": [
+        "裙子什么面料",
+        "连衣裙版型",
+        "碎花裙材质"
+      ],
+      "category": "女装",
+      "keywords": [
+        "夏日碎花连衣裙",
+        "女装",
+        "材质"
+      ],
+      "image": "assets/products/p1001.jpg",
+      "product_id": "P1001",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "夏日碎花连衣裙有哪些尺码？",
+      "answer": "提供 S/M/L/XL 四个尺码，胸围约 84/88/92/96 cm，裙长约 105/107/109/111 cm。版型正常，卡在两个码之间建议选大一码。",
+      "id": "sku_p1001_spec",
+      "aliases": [
+        "裙子尺码",
+        "连衣裙选什么码",
+        "碎花裙尺寸"
+      ],
+      "category": "女装",
+      "keywords": [
+        "夏日碎花连衣裙",
+        "女装",
+        "规格"
+      ],
+      "image": "assets/products/p1001.jpg",
+      "product_id": "P1001",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "夏日碎花连衣裙多久发货？",
+      "answer": "现货商品，工作日 16:00 前付款当天发出，之后 48 小时内发出。默认中通快递，店铺满 199 元包邮。",
+      "id": "sku_p1001_ship",
+      "aliases": [
+        "裙子发货",
+        "连衣裙什么时候发",
+        "碎花裙现货"
+      ],
+      "category": "女装",
+      "keywords": [
+        "夏日碎花连衣裙",
+        "女装",
+        "发货"
+      ],
+      "image": "assets/products/p1001.jpg",
+      "product_id": "P1001",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "夏日碎花连衣裙支持七天无理由退换吗？",
+      "answer": "支持 7 天无理由退换，需吊牌完好、未洗涤未穿着。换码产生的往返运费由买家承担；质量问题由我们承担运费。",
+      "id": "sku_p1001_return",
+      "aliases": [
+        "裙子能退吗",
+        "连衣裙退换",
+        "碎花裙换码"
+      ],
+      "category": "女装",
+      "keywords": [
+        "夏日碎花连衣裙",
+        "女装",
+        "退换"
+      ],
+      "image": "assets/products/p1001.jpg",
+      "product_id": "P1001",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "夏日碎花连衣裙现在有优惠吗？",
+      "answer": "当前页面价即实付价，店铺满 199 元包邮、满 299 元减 20 元，优惠不叠加。",
+      "id": "sku_p1001_promo",
+      "aliases": [
+        "裙子有活动吗",
+        "连衣裙优惠",
+        "碎花裙包邮"
+      ],
+      "category": "女装",
+      "keywords": [
+        "夏日碎花连衣裙",
+        "女装",
+        "优惠"
+      ],
+      "image": "assets/products/p1001.jpg",
+      "product_id": "P1001",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "夏日碎花连衣裙适合什么场合穿？",
+      "answer": "适合日常通勤、约会和周末出游，身高 155–170 cm 的顾客多选 S 或 M 码。外搭针织开衫即可过渡到初秋。",
+      "id": "sku_p1001_scene",
+      "aliases": [
+        "裙子适合什么场合",
+        "连衣裙穿搭",
+        "碎花裙适合谁"
+      ],
+      "category": "女装",
+      "keywords": [
+        "夏日碎花连衣裙",
+        "女装",
+        "使用场景"
+      ],
+      "image": "assets/products/p1001.jpg",
+      "product_id": "P1001",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "轻量降噪蓝牙耳机的材质和重量是多少？",
+      "answer": "耳机与充电盒采用 ABS+PC 材质，单耳约 4.2 g，充电盒约 38 g。支持蓝牙 5.3、IPX4 防汗，Type-C 充电。",
+      "id": "sku_p1002_fabric",
+      "aliases": [
+        "耳机什么材质",
+        "蓝牙耳机重量",
+        "耳机参数"
+      ],
+      "category": "数码",
+      "keywords": [
+        "轻量降噪蓝牙耳机",
+        "数码",
+        "材质"
+      ],
+      "image": "assets/products/p1002.jpg",
+      "product_id": "P1002",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "轻量降噪蓝牙耳机的续航和连接参数怎么样？",
+      "answer": "单次续航约 6 小时，配合充电盒可用约 24 小时；双麦克风通话降噪，支持低延迟游戏模式，可记忆最近一台设备并快速回连。",
+      "id": "sku_p1002_spec",
+      "aliases": [
+        "耳机续航",
+        "蓝牙耳机降噪",
+        "耳机能连几个设备"
+      ],
+      "category": "数码",
+      "keywords": [
+        "轻量降噪蓝牙耳机",
+        "数码",
+        "规格"
+      ],
+      "image": "assets/products/p1002.jpg",
+      "product_id": "P1002",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "轻量降噪蓝牙耳机多久发货？",
+      "answer": "现货商品，48 小时内发出，默认中通快递。满 199 元包邮，急用可在下单后联系人工客服备注。",
+      "id": "sku_p1002_ship",
+      "aliases": [
+        "耳机发货",
+        "蓝牙耳机什么时候发",
+        "耳机现货"
+      ],
+      "category": "数码",
+      "keywords": [
+        "轻量降噪蓝牙耳机",
+        "数码",
+        "发货"
+      ],
+      "image": "assets/products/p1002.jpg",
+      "product_id": "P1002",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "轻量降噪蓝牙耳机支持退换和保修吗？",
+      "answer": "未拆封支持 7 天无理由退货；拆封后出现非人为质量问题，7 天内换新、1 年内保修。人为损坏、进水不在保修范围。",
+      "id": "sku_p1002_return",
+      "aliases": [
+        "耳机能退吗",
+        "耳机保修",
+        "蓝牙耳机售后"
+      ],
+      "category": "数码",
+      "keywords": [
+        "轻量降噪蓝牙耳机",
+        "数码",
+        "退换"
+      ],
+      "image": "assets/products/p1002.jpg",
+      "product_id": "P1002",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "轻量降噪蓝牙耳机有优惠或赠品吗？",
+      "answer": "当前价即实付价，满 299 元减 20 元；随盒附 S/M/L 三副硅胶耳帽，不额外赠送其他配件。",
+      "id": "sku_p1002_promo",
+      "aliases": [
+        "耳机优惠",
+        "蓝牙耳机活动",
+        "耳机送什么"
+      ],
+      "category": "数码",
+      "keywords": [
+        "轻量降噪蓝牙耳机",
+        "数码",
+        "优惠"
+      ],
+      "image": "assets/products/p1002.jpg",
+      "product_id": "P1002",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "轻量降噪蓝牙耳机适合运动戴吗？",
+      "answer": "支持 IPX4 防汗，日常慢跑、健身和通勤都能用；不建议游泳或长时间淋雨。入耳式设计，佩戴时选择贴合耳道的耳帽更稳。",
+      "id": "sku_p1002_scene",
+      "aliases": [
+        "耳机运动",
+        "跑步能戴吗",
+        "耳机通勤"
+      ],
+      "category": "数码",
+      "keywords": [
+        "轻量降噪蓝牙耳机",
+        "数码",
+        "使用场景"
+      ],
+      "image": "assets/products/p1002.jpg",
+      "product_id": "P1002",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "北欧原木床头灯的材质和光源是什么？",
+      "answer": "灯座为白蜡木，灯罩为亚麻面料，E27 灯口，配 1.8 米电源线，三档暖光触控调节。灯泡需另购，建议 5–7 W LED 暖光灯泡。",
+      "id": "sku_p1003_fabric",
+      "aliases": [
+        "床头灯材质",
+        "原木灯参数",
+        "台灯光源"
+      ],
+      "category": "家居",
+      "keywords": [
+        "北欧原木床头灯",
+        "家居",
+        "材质"
+      ],
+      "image": "assets/products/p1003.jpg",
+      "product_id": "P1003",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "北欧原木床头灯的尺寸是多少？",
+      "answer": "整体高约 42 cm，灯罩直径约 24 cm，底座直径约 16 cm，适合放在 60 cm 以上的床头柜或书桌。",
+      "id": "sku_p1003_spec",
+      "aliases": [
+        "床头灯尺寸",
+        "台灯多大",
+        "原木灯规格"
+      ],
+      "category": "家居",
+      "keywords": [
+        "北欧原木床头灯",
+        "家居",
+        "规格"
+      ],
+      "image": "assets/products/p1003.jpg",
+      "product_id": "P1003",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "北欧原木床头灯现在能发货吗？",
+      "answer": "该商品目前已下架且库存为 0，暂时无法下单。预计补货周期约 2 周，需要到货通知可以联系人工客服登记。",
+      "id": "sku_p1003_ship",
+      "aliases": [
+        "床头灯发货",
+        "原木灯有货吗",
+        "台灯缺货"
+      ],
+      "category": "家居",
+      "keywords": [
+        "北欧原木床头灯",
+        "家居",
+        "发货"
+      ],
+      "image": "assets/products/p1003.jpg",
+      "product_id": "P1003",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "北欧原木床头灯支持退换吗？",
+      "answer": "恢复销售后支持 7 天无理由退换，需原包装完好、未使用。灯泡属于耗材，不在整机保修范围；灯座和触控模块保修 1 年。",
+      "id": "sku_p1003_return",
+      "aliases": [
+        "床头灯能退吗",
+        "台灯退换",
+        "原木灯售后"
+      ],
+      "category": "家居",
+      "keywords": [
+        "北欧原木床头灯",
+        "家居",
+        "退换"
+      ],
+      "image": "assets/products/p1003.jpg",
+      "product_id": "P1003",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "北欧原木床头灯还有优惠吗？",
+      "answer": "目前下架状态不参与活动，历史售价为 189 元。补货后是否恢复活动价，以商品页展示为准。",
+      "id": "sku_p1003_promo",
+      "aliases": [
+        "床头灯优惠",
+        "原木灯活动",
+        "台灯价格"
+      ],
+      "category": "家居",
+      "keywords": [
+        "北欧原木床头灯",
+        "家居",
+        "优惠"
+      ],
+      "image": "assets/products/p1003.jpg",
+      "product_id": "P1003",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "北欧原木床头灯适合放哪里？",
+      "answer": "适合卧室床头、书房或客厅边几，暖光适合睡前阅读。灯罩为布艺材质，避免靠近易燃物和直射热源。",
+      "id": "sku_p1003_scene",
+      "aliases": [
+        "床头灯放卧室",
+        "台灯书房",
+        "原木灯搭配"
+      ],
+      "category": "家居",
+      "keywords": [
+        "北欧原木床头灯",
+        "家居",
+        "使用场景"
+      ],
+      "image": "assets/products/p1003.jpg",
+      "product_id": "P1003",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "氨基酸温和洁面乳的成分是什么？",
+      "answer": "采用氨基酸表活配方，无香精、无酒精，pH 约 5.5–6.5，净含量 120 ml。泡沫细腻易冲洗，清洁后不紧绷。",
+      "id": "sku_p1004_fabric",
+      "aliases": [
+        "洁面乳成分",
+        "洗面奶配方",
+        "洁面成分"
+      ],
+      "category": "美妆",
+      "keywords": [
+        "氨基酸温和洁面乳",
+        "美妆",
+        "材质"
+      ],
+      "image": "assets/products/p1004.jpg",
+      "product_id": "P1004",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "氨基酸温和洁面乳适合什么肤质？",
+      "answer": "干皮、油皮和敏感肌均可使用；痘痘破口期建议避开破损处。首次使用可先在耳后做小面积测试。",
+      "id": "sku_p1004_spec",
+      "aliases": [
+        "洁面乳适合敏感肌吗",
+        "洗面奶肤质",
+        "洁面乳油皮"
+      ],
+      "category": "美妆",
+      "keywords": [
+        "氨基酸温和洁面乳",
+        "美妆",
+        "规格"
+      ],
+      "image": "assets/products/p1004.jpg",
+      "product_id": "P1004",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "氨基酸温和洁面乳多久发货？",
+      "answer": "现货商品，48 小时内发出。含液体类商品默认走陆运，偏远地区时效会延长 1–2 天。",
+      "id": "sku_p1004_ship",
+      "aliases": [
+        "洁面乳发货",
+        "洗面奶什么时候发",
+        "洁面现货"
+      ],
+      "category": "美妆",
+      "keywords": [
+        "氨基酸温和洁面乳",
+        "美妆",
+        "发货"
+      ],
+      "image": "assets/products/p1004.jpg",
+      "product_id": "P1004",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "氨基酸温和洁面乳拆封后能退吗？",
+      "answer": "未拆封支持 7 天无理由退货；拆封后属于个人护理用品，非质量问题不支持退货。出现变质、漏液等问题可拍照联系客服补发或退款。",
+      "id": "sku_p1004_return",
+      "aliases": [
+        "洁面乳能退吗",
+        "洗面奶退货",
+        "洁面乳售后"
+      ],
+      "category": "美妆",
+      "keywords": [
+        "氨基酸温和洁面乳",
+        "美妆",
+        "退换"
+      ],
+      "image": "assets/products/p1004.jpg",
+      "product_id": "P1004",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "氨基酸温和洁面乳有优惠吗？",
+      "answer": "当前页面价即实付价，满 199 元包邮、满 299 元减 20 元。暂不额外赠送小样。",
+      "id": "sku_p1004_promo",
+      "aliases": [
+        "洁面乳优惠",
+        "洗面奶活动",
+        "洁面乳赠品"
+      ],
+      "category": "美妆",
+      "keywords": [
+        "氨基酸温和洁面乳",
+        "美妆",
+        "优惠"
+      ],
+      "image": "assets/products/p1004.jpg",
+      "product_id": "P1004",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "氨基酸温和洁面乳怎么使用？",
+      "answer": "早晚各一次，取黄豆大小加水揉出泡沫，打圈清洁 30 秒后用温水冲净。搭配保湿水乳使用，避免与高浓度酸类产品同时上脸。",
+      "id": "sku_p1004_scene",
+      "aliases": [
+        "洁面乳用法",
+        "洗面奶怎么洗",
+        "洁面使用步骤"
+      ],
+      "category": "美妆",
+      "keywords": [
+        "氨基酸温和洁面乳",
+        "美妆",
+        "使用场景"
+      ],
+      "image": "assets/products/p1004.jpg",
+      "product_id": "P1004",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "每日坚果混合装里有哪些坚果？",
+      "answer": "每袋含巴旦木、腰果、核桃仁和蔓越莓干，每袋 25 g，共 30 袋。独立小袋锁鲜，不添加额外糖霜。",
+      "id": "sku_p1005_fabric",
+      "aliases": [
+        "坚果成分",
+        "每日坚果有什么",
+        "混合坚果配料"
+      ],
+      "category": "食品",
+      "keywords": [
+        "每日坚果混合装 30 袋",
+        "食品",
+        "材质"
+      ],
+      "image": "assets/products/p1005.jpg",
+      "product_id": "P1005",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "每日坚果混合装的保质期和储存方式是什么？",
+      "answer": "保质期 6 个月，生产日期见外盒。未开封常温阴凉干燥处保存，开封后建议当天吃完，避免受潮。",
+      "id": "sku_p1005_spec",
+      "aliases": [
+        "坚果保质期",
+        "每日坚果怎么存",
+        "坚果规格"
+      ],
+      "category": "食品",
+      "keywords": [
+        "每日坚果混合装 30 袋",
+        "食品",
+        "规格"
+      ],
+      "image": "assets/products/p1005.jpg",
+      "product_id": "P1005",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "每日坚果混合装多久发货？",
+      "answer": "现货商品，48 小时内发出。食品类默认走普通快递，满 199 元包邮。",
+      "id": "sku_p1005_ship",
+      "aliases": [
+        "坚果发货",
+        "每日坚果什么时候发",
+        "坚果现货"
+      ],
+      "category": "食品",
+      "keywords": [
+        "每日坚果混合装 30 袋",
+        "食品",
+        "发货"
+      ],
+      "image": "assets/products/p1005.jpg",
+      "product_id": "P1005",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "每日坚果混合装拆封后能退吗？",
+      "answer": "食品类拆封后不支持 7 天无理由退货；如遇包装破损、受潮或变质，可拍照联系客服补发或退款。",
+      "id": "sku_p1005_return",
+      "aliases": [
+        "坚果能退吗",
+        "每日坚果退货",
+        "坚果售后"
+      ],
+      "category": "食品",
+      "keywords": [
+        "每日坚果混合装 30 袋",
+        "食品",
+        "退换"
+      ],
+      "image": "assets/products/p1005.jpg",
+      "product_id": "P1005",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "每日坚果混合装有优惠吗？",
+      "answer": "当前价即实付价，满 199 元包邮、满 299 元减 20 元。多盒一起下单可合并计算满减。",
+      "id": "sku_p1005_promo",
+      "aliases": [
+        "坚果优惠",
+        "每日坚果活动",
+        "坚果满减"
+      ],
+      "category": "食品",
+      "keywords": [
+        "每日坚果混合装 30 袋",
+        "食品",
+        "优惠"
+      ],
+      "image": "assets/products/p1005.jpg",
+      "product_id": "P1005",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "每日坚果混合装适合什么时候吃？",
+      "answer": "适合办公室加餐、早餐搭配和差旅携带。对坚果过敏者请勿食用；儿童食用时建议家长陪同，避免呛咳。",
+      "id": "sku_p1005_scene",
+      "aliases": [
+        "坚果适合谁",
+        "每日坚果怎么吃",
+        "坚果加餐"
+      ],
+      "category": "食品",
+      "keywords": [
+        "每日坚果混合装 30 袋",
+        "食品",
+        "使用场景"
+      ],
+      "image": "assets/products/p1005.jpg",
+      "product_id": "P1005",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "儿童益智积木的材质和安全标准是什么？",
+      "answer": "采用大颗粒圆角 ABS 材质，通过 3C 认证，适合 3 岁以上儿童。表面光滑无毛刺，拼搭时不易划手。",
+      "id": "sku_p1006_fabric",
+      "aliases": [
+        "积木材质",
+        "儿童积木安全",
+        "积木什么材料"
+      ],
+      "category": "母婴",
+      "keywords": [
+        "儿童益智积木 120 粒",
+        "母婴",
+        "材质"
+      ],
+      "image": "assets/products/p1006.jpg",
+      "product_id": "P1006",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "儿童益智积木一盒有多少粒？",
+      "answer": "每盒 120 粒基础砖，含多种颜色和形状，附拼搭说明书。收纳建议使用原盒或分格收纳箱。",
+      "id": "sku_p1006_spec",
+      "aliases": [
+        "积木多少粒",
+        "儿童积木规格",
+        "积木套装内容"
+      ],
+      "category": "母婴",
+      "keywords": [
+        "儿童益智积木 120 粒",
+        "母婴",
+        "规格"
+      ],
+      "image": "assets/products/p1006.jpg",
+      "product_id": "P1006",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "儿童益智积木多久发货？",
+      "answer": "现货商品，48 小时内发出。大件玩具默认中通快递，满 199 元包邮。",
+      "id": "sku_p1006_ship",
+      "aliases": [
+        "积木发货",
+        "儿童积木什么时候发",
+        "积木现货"
+      ],
+      "category": "母婴",
+      "keywords": [
+        "儿童益智积木 120 粒",
+        "母婴",
+        "发货"
+      ],
+      "image": "assets/products/p1006.jpg",
+      "product_id": "P1006",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "儿童益智积木拆封后能退吗？",
+      "answer": "未拆封支持 7 天无理由退货；拆封后非质量问题不支持退货。缺件、破损可在 7 天内拍照联系客服补发。",
+      "id": "sku_p1006_return",
+      "aliases": [
+        "积木能退吗",
+        "儿童积木退货",
+        "积木售后"
+      ],
+      "category": "母婴",
+      "keywords": [
+        "儿童益智积木 120 粒",
+        "母婴",
+        "退换"
+      ],
+      "image": "assets/products/p1006.jpg",
+      "product_id": "P1006",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "儿童益智积木有优惠吗？",
+      "answer": "当前价即实付价，满 199 元包邮、满 299 元减 20 元。暂不参加其他赠品活动。",
+      "id": "sku_p1006_promo",
+      "aliases": [
+        "积木优惠",
+        "儿童积木活动",
+        "积木满减"
+      ],
+      "category": "母婴",
+      "keywords": [
+        "儿童益智积木 120 粒",
+        "母婴",
+        "优惠"
+      ],
+      "image": "assets/products/p1006.jpg",
+      "product_id": "P1006",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "儿童益智积木适合几岁孩子？",
+      "answer": "适合 3–6 岁儿童，重点培养空间认知和动手能力。3 岁以下不建议使用，低龄儿童需家长全程陪同。",
+      "id": "sku_p1006_scene",
+      "aliases": [
+        "积木适合几岁",
+        "儿童积木玩法",
+        "积木早教"
+      ],
+      "category": "母婴",
+      "keywords": [
+        "儿童益智积木 120 粒",
+        "母婴",
+        "使用场景"
+      ],
+      "image": "assets/products/p1006.jpg",
+      "product_id": "P1006",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "专业缓震跑鞋的材质和重量是多少？",
+      "answer": "鞋面为透气网布，中底为高回弹 EVA，后跟带稳定片；42 码单只约 260 g。适合 5–10 公里日常慢跑。",
+      "id": "sku_p1007_fabric",
+      "aliases": [
+        "跑鞋材质",
+        "缓震跑鞋参数",
+        "跑鞋重量"
+      ],
+      "category": "运动",
+      "keywords": [
+        "专业缓震跑鞋",
+        "运动",
+        "材质"
+      ],
+      "image": "assets/products/p1007.jpg",
+      "product_id": "P1007",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "专业缓震跑鞋的尺码怎么选？",
+      "answer": "提供 36–45 码，鞋楦偏窄，建议比平时运动鞋选大半码；脚宽或高脚背建议选大 1 码。试穿请在室内进行。",
+      "id": "sku_p1007_spec",
+      "aliases": [
+        "跑鞋尺码",
+        "跑鞋选大半码吗",
+        "跑鞋鞋楦"
+      ],
+      "category": "运动",
+      "keywords": [
+        "专业缓震跑鞋",
+        "运动",
+        "规格"
+      ],
+      "image": "assets/products/p1007.jpg",
+      "product_id": "P1007",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "专业缓震跑鞋多久发货？",
+      "answer": "现货商品，48 小时内发出，当前库存仅 3 双。下单后按付款顺序发出，满 199 元包邮。",
+      "id": "sku_p1007_ship",
+      "aliases": [
+        "跑鞋发货",
+        "跑鞋什么时候发",
+        "跑鞋现货"
+      ],
+      "category": "运动",
+      "keywords": [
+        "专业缓震跑鞋",
+        "运动",
+        "发货"
+      ],
+      "image": "assets/products/p1007.jpg",
+      "product_id": "P1007",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "专业缓震跑鞋支持试穿退换吗？",
+      "answer": "支持 7 天无理由退换，鞋底不沾地、吊牌和原盒完好。建议室内短时间试穿确认尺码，外穿或磨损后不支持退货。",
+      "id": "sku_p1007_return",
+      "aliases": [
+        "跑鞋能退吗",
+        "跑鞋退换",
+        "跑鞋试穿"
+      ],
+      "category": "运动",
+      "keywords": [
+        "专业缓震跑鞋",
+        "运动",
+        "退换"
+      ],
+      "image": "assets/products/p1007.jpg",
+      "product_id": "P1007",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "专业缓震跑鞋有优惠吗？",
+      "answer": "当前价即实付价，满 299 元减 20 元。库存紧张，暂不参加其他折扣活动。",
+      "id": "sku_p1007_promo",
+      "aliases": [
+        "跑鞋优惠",
+        "跑鞋活动",
+        "跑鞋满减"
+      ],
+      "category": "运动",
+      "keywords": [
+        "专业缓震跑鞋",
+        "运动",
+        "优惠"
+      ],
+      "image": "assets/products/p1007.jpg",
+      "product_id": "P1007",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "专业缓震跑鞋适合什么跑步场景？",
+      "answer": "适合 5–10 公里慢跑、健身和日常通勤，不适合竞速或越野。体重较大或初跑者建议先从短距离开始适应。",
+      "id": "sku_p1007_scene",
+      "aliases": [
+        "跑鞋适合什么配速",
+        "跑鞋日常穿",
+        "缓震跑鞋场景"
+      ],
+      "category": "运动",
+      "keywords": [
+        "专业缓震跑鞋",
+        "运动",
+        "使用场景"
+      ],
+      "image": "assets/products/p1007.jpg",
+      "product_id": "P1007",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "复古帆布单肩包的材质是什么？",
+      "answer": "包身为 16 安加厚帆布，肩带为头层牛皮，内衬涤纶。主袋可放下 13 英寸笔记本，内置拉链暗袋。",
+      "id": "sku_p1008_fabric",
+      "aliases": [
+        "帆布包材质",
+        "单肩包面料",
+        "帆布包参数"
+      ],
+      "category": "箱包",
+      "keywords": [
+        "复古帆布单肩包",
+        "箱包",
+        "材质"
+      ],
+      "image": "assets/products/p1008.jpg",
+      "product_id": "P1008",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "复古帆布单肩包的尺寸和容量是多少？",
+      "answer": "尺寸约 32×26×10 cm，肩带长度 70–120 cm 可调，可放下 13 英寸笔记本、A4 文件和日常随身物品。",
+      "id": "sku_p1008_spec",
+      "aliases": [
+        "帆布包尺寸",
+        "单肩包容量",
+        "帆布包能放电脑吗"
+      ],
+      "category": "箱包",
+      "keywords": [
+        "复古帆布单肩包",
+        "箱包",
+        "规格"
+      ],
+      "image": "assets/products/p1008.jpg",
+      "product_id": "P1008",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "复古帆布单肩包现在能发货吗？",
+      "answer": "该商品目前已下架，暂时无法下单，预计 12 月中旬补货。需要到货通知可以联系人工客服登记。",
+      "id": "sku_p1008_ship",
+      "aliases": [
+        "帆布包发货",
+        "单肩包有货吗",
+        "帆布包缺货"
+      ],
+      "category": "箱包",
+      "keywords": [
+        "复古帆布单肩包",
+        "箱包",
+        "发货"
+      ],
+      "image": "assets/products/p1008.jpg",
+      "product_id": "P1008",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "复古帆布单肩包支持退换吗？",
+      "answer": "恢复销售后支持 7 天无理由退换，需未使用、吊牌完好、不影响二次销售。五金或肩带质量问题由我们承担运费。",
+      "id": "sku_p1008_return",
+      "aliases": [
+        "帆布包能退吗",
+        "单肩包退货",
+        "帆布包售后"
+      ],
+      "category": "箱包",
+      "keywords": [
+        "复古帆布单肩包",
+        "箱包",
+        "退换"
+      ],
+      "image": "assets/products/p1008.jpg",
+      "product_id": "P1008",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "复古帆布单肩包还有优惠吗？",
+      "answer": "目前下架状态不参与活动，历史售价 139 元。补货后价格和活动以商品页为准。",
+      "id": "sku_p1008_promo",
+      "aliases": [
+        "帆布包优惠",
+        "单肩包活动",
+        "帆布包价格"
+      ],
+      "category": "箱包",
+      "keywords": [
+        "复古帆布单肩包",
+        "箱包",
+        "优惠"
+      ],
+      "image": "assets/products/p1008.jpg",
+      "product_id": "P1008",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    },
+    {
+      "question": "复古帆布单肩包适合通勤吗？",
+      "answer": "适合通勤、上课和短途出行，米色帆布配深棕肩带比较百搭。装重物时建议斜挎，减轻单肩压力。",
+      "id": "sku_p1008_scene",
+      "aliases": [
+        "帆布包通勤",
+        "单肩包搭配",
+        "帆布包适合谁"
+      ],
+      "category": "箱包",
+      "keywords": [
+        "复古帆布单肩包",
+        "箱包",
+        "使用场景"
+      ],
+      "image": "assets/products/p1008.jpg",
+      "product_id": "P1008",
+      "priority": 14,
+      "enabled": true,
+      "updated_at": "2026-12-02T10:00:00+08:00"
+    }
+  ]
+}
