@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f4ef"/>
+      <stop offset="1" stop-color="#e9e3d9"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="720" fill="url(#bg)"/>
+  <rect x="150" y="210" width="420" height="300" rx="24" fill="#ffffff" stroke="#d9d2c6"/>
+  <path d="M150 270h420" stroke="#e8e2d8" stroke-width="4"/>
+  <circle cx="186" cy="240" r="8" fill="#e1251b"/>
+  <circle cx="212" cy="240" r="8" fill="#ffb020"/>
+  <circle cx="238" cy="240" r="8" fill="#22a06b"/>
+  <rect x="200" y="320" width="180" height="24" rx="12" fill="#e6e0d6"/>
+  <rect x="200" y="366" width="240" height="16" rx="8" fill="#eee9e1"/>
+  <rect x="200" y="396" width="200" height="16" rx="8" fill="#eee9e1"/>
+  <text x="360" y="590" text-anchor="middle" font-family="sans-serif" font-size="28" fill="#9b9488">商品图片占位</text>
+</svg>

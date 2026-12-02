@@ -1,0 +1,56 @@
+/* 嵌入模式覆盖：去掉工作台外壳，让对话区占满 iframe 视口 */
+
+body.is-embed {
+  height: 100vh;
+  overflow: hidden;
+  background: var(--surface-0, #fff);
+}
+
+body.is-embed .embed-page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  min-height: 0;
+  padding: 0;
+}
+
+body.is-embed .cs-chat {
+  grid-template-columns: minmax(0, 1fr);
+  height: 100vh;
+  min-height: 0;
+  gap: 0;
+}
+
+/* 嵌入场景没有会话侧栏与工作台上下留白 */
+body.is-embed .cs-sessions {
+  display: none;
+}
+
+/* 窄面板里快捷问题改为换行排列，避免右侧被裁掉且无滚动提示 */
+body.is-embed .cs-quick {
+  flex-wrap: wrap;
+  overflow-x: visible;
+  row-gap: 6px;
+}
+
+body.is-embed .cs-window {
+  border-radius: 0;
+  border: none;
+  box-shadow: none;
+  height: 100%;
+}
+
+body.is-embed .cs-footnote {
+  padding-bottom: 10px;
+}
+
+@media (max-width: 520px) {
+  body.is-embed .cs-chat {
+    height: 100dvh;
+    min-height: 0;
+  }
+
+  body.is-embed .cs-message-list .message {
+    max-width: 92%;
+  }
+}

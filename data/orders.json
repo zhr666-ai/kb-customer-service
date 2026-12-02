@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "note": "示例订单数据，仅用于本地演示；接入真实业务时替换为订单服务查询。",
+  "orders": [
+    {
+      "order_id": "20261201001",
+      "status": "待收货",
+      "created_at": "2026-11-28",
+      "amount": 129.0,
+      "items": [
+        { "title": "夏季碎花连衣裙", "quantity": 1 }
+      ],
+      "logistics": {
+        "carrier": "顺丰速运",
+        "tracking_no": "SF1234567890",
+        "latest": "已到达上海转运中心"
+      },
+      "refund": { "state": "none" },
+      "invoice": { "state": "available" },
+      "phone_last4": "8821"
+    },
+    {
+      "order_id": "20261201002",
+      "status": "已签收",
+      "created_at": "2026-11-25",
+      "amount": 299.0,
+      "items": [
+        { "title": "无线蓝牙耳机", "quantity": 1 }
+      ],
+      "logistics": {
+        "carrier": "中通快递",
+        "tracking_no": "ZT9876543210",
+        "latest": "已签收，签收人：本人"
+      },
+      "refund": { "state": "processing", "amount": 299.0, "submitted_at": "2026-12-01" },
+      "invoice": { "state": "issued", "title": "个人", "type": "电子普通发票" },
+      "phone_last4": "6602"
+    },
+    {
+      "order_id": "20261201003",
+      "status": "已完成",
+      "created_at": "2026-11-20",
+      "amount": 158.0,
+      "items": [
+        { "title": "保温杯", "quantity": 2 }
+      ],
+      "logistics": {
+        "carrier": "圆通速递",
+        "tracking_no": "YT5566778899",
+        "latest": "已签收"
+      },
+      "refund": { "state": "completed", "amount": 158.0, "refunded_at": "2026-11-30" },
+      "invoice": { "state": "not_available", "reason": "订单已退款，无法开票" },
+      "phone_last4": "1173"
+    },
+    {
+      "order_id": "20261201004",
+      "status": "待发货",
+      "created_at": "2026-12-01",
+      "amount": 89.0,
+      "items": [
+        { "title": "儿童绘本套装", "quantity": 1 }
+      ],
+      "logistics": null,
+      "refund": { "state": "none" },
+      "invoice": { "state": "not_available", "reason": "订单尚未完成" },
+      "phone_last4": "4408"
+    }
+  ]
+}
